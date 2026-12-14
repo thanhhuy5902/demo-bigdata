@@ -1,0 +1,13 @@
+services:
+  hadoop:
+    build: .
+    container_name: bigdata-lab
+    volumes:
+      - .:/lab              # mã nguồn và dữ liệu của repo
+      - hadoop-data:/data   # dữ liệu HDFS và metastore của Hive, giữ lại khi tắt container
+    ports:
+      - "9870:9870"         # giao diện web HDFS (NameNode)
+      - "8088:8088"         # giao diện web YARN (ResourceManager)
+
+volumes:
+  hadoop-data:

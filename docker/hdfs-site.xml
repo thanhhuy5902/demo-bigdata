@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<configuration>
+  <!-- Chỉ có 1 DataNode nên mỗi block chỉ giữ 1 replica -->
+  <property>
+    <name>dfs.replication</name>
+    <value>1</value>
+  </property>
+  <property>
+    <name>dfs.namenode.name.dir</name>
+    <value>file:///data/hdfs/namenode</value>
+  </property>
+  <property>
+    <name>dfs.datanode.data.dir</name>
+    <value>file:///data/hdfs/datanode</value>
+  </property>
+</configuration>

@@ -1,0 +1,6 @@
+# File log giải nén do run.sh tạo ra
+access_log_Aug95
+# Log và metastore sinh ra khi chạy Pig/Hive
+derby.log
+metastore_db/
+pig_*.log
